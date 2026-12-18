@@ -1,14 +1,14 @@
 {% set python_min = "3.9" %}
 {% set name = "usgs-strec" %}
-{% set version = "2.3.14" %}
+{% set version = "2.3.15" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/usgs_strec-{{ version }}.tar.gz
-  sha256: f1412a8b46ea56bfd111cefdfff1b3bb0d6136153bba445c9fe4a60bb9acc3a4
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/usgs_strec-{{ version }}.tar.gz
+  sha256: b48bbb8959dfeb14463ce894e8b5bcc7fac2caf3b4cd2f20c96f6ee4d67bed34
 
 build:
   entry_points:

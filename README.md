@@ -3,9 +3,9 @@ About usgs-strec-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/usgs-strec-feedstock/blob/main/LICENSE.txt)
 
-Home: https://code.usgs.gov/ghsc/esi/strec
+Home: https://pypi.org/project/usgs-strec/
 
-Package license: LicenseRef-PublicDomain
+Package license: CC0-1.0
 
 Summary: USGS SeismoTectonic Regime Earthquake Calculator (STREC)
 

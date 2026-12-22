@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "2.3.15"
+  version: "2.3.16"
 
 package:
   name: usgs-strec
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/u/usgs-strec/usgs_strec-${{ version }}.tar.gz
-  sha256: b48bbb8959dfeb14463ce894e8b5bcc7fac2caf3b4cd2f20c96f6ee4d67bed34
+  sha256: 7a7fe922a22f710645aaecd284fbf76c277cda2c7733aa7b59706856cc325d8f
 
 build:
   number: 0
